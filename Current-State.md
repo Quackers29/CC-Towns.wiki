@@ -1,12 +1,12 @@
 
-  # Town Generation: Completed
+  # Town Generation
   Three town spawning methods: manual, singular(one after the other), and exponential(all towns spawn towns).
   Options to set generation range and minimum distance requirements.
   Feature to enable self-destruct for clearing active towns.
   
 ![2023-11-30_22 06 20](https://github.com/Quackers29/CC-Towns/assets/11053436/6be31665-aed0-4200-b879-b649597be827)
 
-  # Trading: Completed
+  # Trading
   Features a Trading and History window.
   Towns monitor restock levels of resources; surplus triggers an auction.
   Scarcity leads to automated bids on auctions based on multiple factors.
@@ -19,7 +19,7 @@
 ![2023-11-23_22 45 58](https://github.com/Quackers29/CC-Towns/assets/11053436/30954a99-5df0-4cf5-93ef-41206c70a2c1)
 
 
-  # Upgrades: Completed
+  # Upgrades
   List all upgrades, can set Possible upgrades per town type, can set default Base upgrades per town,
   Each Possible upgrade is listed in the Upgrades page, each can be selected to its own Display page,
   Display pages show requirements of the upgrade and list the resource Cost and Prerequisites.
@@ -31,7 +31,7 @@
 
 ![2023-10-11_19 58 42](https://github.com/Quackers29/CC-Towns/assets/11053436/cef4b9c9-e137-48b4-9a01-58a5632feb06)
   
-  # Resources: Completed
+  # Resources
   Lists town resources, Pull in entire chest worth of resources into the town at a time, Output a stack of resources until resource depleted.
   A - Auto, inputs all and outputs selected items once a second 
   
@@ -41,7 +41,7 @@
 
 ![2023-10-11_20 01 16](https://github.com/Quackers29/CC-Towns/assets/11053436/1defc039-2001-420e-a595-b782ed4b472d)
 
-  # Production: Compelted
+  # Production
   Like Upgrades, lists all production available, can select each to a Display page, 
   Display page shows amount produced, the duration taken to make the items and the lists the resource Cost and Prerequisites.
   Once toggled on from the Display screen, outputs items until the costs run out of the max capacity is reached.
@@ -49,7 +49,7 @@
 ![2023-10-14_08 03 11](https://github.com/Quackers29/CC-Towns/assets/11053436/bd273309-e8aa-4f32-a724-fe69c840bd2c)
 
   
-  # Misc: Completed
+  # Misc
   Randomly selected town name, town biome search (to weigh town type probability), Auto scaling of Monitor (2x3 min)
   
 ![2023-10-11_20 30 47](https://github.com/Quackers29/CC-Towns/assets/11053436/8b2deb60-fbae-4249-9b1e-10cf7921101d)
