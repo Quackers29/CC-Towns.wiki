@@ -21,11 +21,11 @@
   },
   "town": {
     "startup": false, -- unused
-    "minDistance": 8, -- 
+    "minDistance": 8, -- stops generation of new town if within distance of another
     "restart": 0, -- unused
     "adminWait": 10, -- time in seconds a town will check the admin loop which includes restart commands
     "maxSpawnRange": 50, -- max range a town can spawn entities 
-    "maxVillagerOut": 20, --
+    "maxVillagerOut": 20, -- unused
     "maxLineLength": 20, -- max range a town has between to spawn ends
     "maxChestRange": 20, -- max range a town chest can be placed
     "villagerSpacing": 1, -- entity spawn spacing radius in meters 1 default 0.7 safe minimum
@@ -47,7 +47,7 @@
   },
   "tourist": {
     "genCostEnabled": false, -- enable genCosts removed from the town per tourist generated
-    "genCosts": { -- cost per tourist
+    "genCosts": { -- cost per tourist, item:quantity
       "minecraft:bread": 50
     },
     "genTime": 30, -- base generation time per tourist in seconds
@@ -61,7 +61,7 @@
     "payItem": "minecraft:emerald", -- item used for tourists to pay for trip
     "historyMax": 20, -- max history items saved in settings
     "milestonesEnabled": true, -- enable milestones
-    "milestones": {
+    "milestones": { -- "<Distance>" : [{ "item": <item>, "quantity": <quantity>, "weight": <weight (higher = more likely)> }]
       "50": [{ "item": "minecraft:cooked_beef", "quantity": 1 }],
       "100": [
         { "item": "minecraft:nether_star", "quantity": 1, "weight": 1 },
@@ -72,11 +72,90 @@
       ]
     }
   },
-  "population": {
-    "generationCost": true,
-    "upkeep": false
+  "population": { 
+    "generationCost": true, -- unused
+    "upkeep": false -- unused
   }
 
 = Town Settings
 
-test
+
+  "general": {
+    "biomeDist": 0, -- Distance of the closest biome from the search
+    "biome": null -- Closest biome from the search
+  },
+  "trade": {
+    "willingness": 0.8, -- unused
+    "favorable": ["food", "iron"] -- unsed
+  },
+  "upgrades": { 
+    "base": ["Logging_upgrade1"], -- upgrades included in new towns
+    "possible": ["Logging_upgrade2", "Logging_upgrade1"] -- all possible upgrades the town can get
+  },
+  "town": {
+    "name": null, -- name of the town
+    "baseType": "Logging_Town", -- usued
+    "description": "A town specialized in logging activities." -- unused
+  },
+  "resources":{
+    "baseCapacity": 10000, -- base capacity of the town
+    "currentCapacity": 10000, -- current capacity
+    "restockThreshold":0.4, -- trade will search to buy item if threshold x keepinstock item
+    "excessThreshold":2.0, -- trade will sell excess item if threshold x keepinstock item
+    "currencyHold": 1000, -- minstock of currency that trade will not use
+    "keepInstock":{ -- itemID:number to keep instock
+      "minecraft:iron_ingot":500,
+      "minecraft:oak_log":2000,
+      "minecraft:bread":1000
+    },
+    "input": { "x": 0, "y": 0, "z": 0 }, -- chest location for input
+    "output": { "x": 0, "y": 0, "z": 0 } -- chest location for output
+  },
+  "lastRestarted": null, -- used to check if town needs restarting
+  "population":{ -- Mostly unused until release
+    "input": { "x": null, "y": 0, "z": 0, "radius":5 },
+    "output": { "x": null, "y": 0, "z": 0, "x2": 0, "y2": 0, "z2": 0, "method": "Line", "radius":5, "max":5},
+    "lastUpkeep":null,
+    "lastGen":null,
+    "wait":60,
+    "upkeepTime":600,
+    "emigrationRatio":0.4,
+    "popCurrent":10,
+    "autoInput":false,
+    "popCap":12,
+    "capFactors":{
+      "base":12
+    },
+    "gen":1,
+    "genFactors":{
+      "base":1
+    },
+    "genTime":120,
+    "genTimeFactors":{
+      "base":60
+    },
+    "thresholdRatio":0.2,
+    "genCosts": {
+      "minecraft:bread": 50
+    },
+    "upkeepCosts": {
+      "minecraft:bread": 1
+    },
+    "popList":{
+      "Villager":10
+    }
+  },
+  "tourist":{
+    "input": { "x": null, "y": 0, "z": 0, "radius":5 }, -- input location and radius of capture
+    "output": { "x": null, "y": 0, "z": 0, "x2": 0, "y2": 0, "z2": 0, "method": "Line", "radius":5, "max":-1}, -- Output positions, method = Line (between two points) or Point (first point only), radius = unused, max = max output of town or -1 = use Admin Settings
+    "lastTourist":null, -- time of last tourist generated
+    "touristTime":-1, -- time in seconds of tourist generation, -1 = use Admin Settings
+    "touristCap":-1, -- town capacity of town tourists, -1 = use Admin Settings
+    "touristCurrent":5, -- current tourists in town
+    "touristOutput":false, -- output tourist 
+    "autoInput":false, -- automatic input
+    "gen":1, -- amount of tourists generated per time
+    "History":{} -- list of tourists inputted into town, timestamped
+  }
+
+
