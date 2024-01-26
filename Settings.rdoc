@@ -1,4 +1,4 @@
-Admin Settings
+= Admin Settings
 
   "main": {
    "packages": { --enable specific packages of the project
@@ -76,3 +76,6 @@ Admin Settings
     "upkeep": false
   }
 
+= Town Settings
+
+test
