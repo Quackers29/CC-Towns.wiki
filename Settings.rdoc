@@ -59,6 +59,7 @@
     "payMinDist": 50, -- minimum distance tourist must travel before paying
     "payDistPerItem": 10, -- tourists pay distance per payment item
     "payItem": "minecraft:emerald", -- item used for tourists to pay for trip
+    "historyMax": 20, -- max history items saved in settings
     "milestonesEnabled": true, -- enable milestones
     "milestones": {
       "50": [{ "item": "minecraft:cooked_beef", "quantity": 1 }],
