@@ -1,7 +1,7 @@
 = Admin Settings
 
   "main": {
-   "packages": { --enable specific packages of the project
+   "packages": { -- enable specific packages of the project
       "tourist": true,
       "population": false, -- unused
       "production": true,
