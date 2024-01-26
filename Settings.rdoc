@@ -1,14 +1,13 @@
 # Admin Settings
 
-{
   "main": {
-    "packages": { --enable specific packages of the project
+   "packages": { --enable specific packages of the project
       "tourist": true,
       "population": false, -- unused
       "production": true,
       "resources": true,
       "upgrades": true,
-      "trade": false, can be used
+      "trade": false, -- can be used
       "generation": false -- experimental use with caution 
     },
     "version": 1, -- version number alter to adapt the code to different versions of mc
@@ -44,23 +43,23 @@
     "monitorBuild": true, -- enables monitor building and removal around the new town computer
     "monitorOut": 2, -- monitor blocks wide the new town will have excluding the centre 
     "monitorHigh": 3, -- monitor blocks high the new town will have
-    "biomeCheck": false --checks which biome from the biome list the town is in on creation
+    "biomeCheck": false -- checks which biome from the biome list the town is in on creation
   },
   "tourist": {
-    "genCostEnabled": false, --enable genCosts removed from the town per tourist generated
-    "genCosts": { --cost per tourist
+    "genCostEnabled": false, -- enable genCosts removed from the town per tourist generated
+    "genCosts": { -- cost per tourist
       "minecraft:bread": 50
     },
-    "genTime": 30, --base generation time per tourist in seconds
-    "genCap": 10, --max tourists in the town
-    "maxOut": 5, --max tourists out per town
-    "textColor": "yellow", --colour of tourist name
-    "dropReward": false, --drop the items at the tourist input location or store in the town
-    "payEnabled": true, --enable payment from tourists
-    "payMinDist": 50, --minimum distance tourist must travel before paying
-    "payDistPerItem": 10, --tourists pay distance per payment item
-    "payItem": "minecraft:emerald", --item used for tourists to pay for trip
-    "milestonesEnabled": true, --enable milestones
+    "genTime": 30, -- base generation time per tourist in seconds
+    "genCap": 10, -- max tourists in the town
+    "maxOut": 5, -- max tourists out per town
+    "textColor": "yellow", -- colour of tourist name
+    "dropReward": false, -- drop the items at the tourist input location or store in the town
+    "payEnabled": true, -- enable payment from tourists
+    "payMinDist": 50, -- minimum distance tourist must travel before paying
+    "payDistPerItem": 10, -- tourists pay distance per payment item
+    "payItem": "minecraft:emerald", -- item used for tourists to pay for trip
+    "milestonesEnabled": true, -- enable milestones
     "milestones": {
       "50": [{ "item": "minecraft:cooked_beef", "quantity": 1 }],
       "100": [
@@ -76,4 +75,4 @@
     "generationCost": true,
     "upkeep": false
   }
-}
+
