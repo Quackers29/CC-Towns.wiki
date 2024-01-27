@@ -109,7 +109,8 @@
       "minecraft:bread":1000
     },
     "input": { "x": 0, "y": 0, "z": 0 }, -- chest location for input
-    "output": { "x": 0, "y": 0, "z": 0 } -- chest location for output
+    "output": { "x": 0, "y": 0, "z": 0 } -- chest location for output,
+    "continuousOutput":true -- toogle for continuous output of resources
   },
   "lastRestarted": null, -- used to check if town needs restarting
   "population":{ -- Mostly unused until release
