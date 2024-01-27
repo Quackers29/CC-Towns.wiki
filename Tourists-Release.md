@@ -7,9 +7,9 @@
 * Payment displayed in green for transport,
 * Reward displayed in yellow for reaching milestones
 
-# Use Guide
+# User Guide
 
-## Follow standard installation guide to get a town placed here:
+## Follow standard installation guide to get a town placed:
 https://github.com/Quackers29/CC-Towns/wiki/Installation
 
 ## Tourist tab on the Town home screen: 
