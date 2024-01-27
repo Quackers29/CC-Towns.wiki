@@ -1,5 +1,7 @@
 = Admin Settings
 
+To access run command "edit Adminsettings.lua"
+
   "main": {
    "packages": { -- enable specific packages of the project
       "tourist": true,
@@ -79,6 +81,7 @@
 
 = Town Settings
 
+To access run Command "Command edit"
 
   "general": {
     "biomeDist": 0, -- Distance of the closest biome from the search
