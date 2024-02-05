@@ -1,6 +1,11 @@
-Server settings: command block use to true, command block output to false
+Server settings: 
+Command block use to true, 
+Command block output to false 
+
+`/gamerule commandBlockOutput false`
   
 Get a command computer, only accessable in creative or through /give command
+
 `/give (user) computercraft:computer_command`
 
 Place down the computer, Monitors will later spawn 3 blocks high and 5 wide with IN/OUT chests 1 block higher than the computer (This can be adjusted in Admin Settings https://github.com/Quackers29/CC-Towns/wiki/Settings)
