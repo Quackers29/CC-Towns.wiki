@@ -14,7 +14,7 @@
 # User Guide
 
 ## Follow standard installation guide to get a town placed:
-https://github.com/Quackers29/CC-Towns/wiki/Installation
+https://github.com/Quackers29/CC-Towns/wiki/Installation-&-Setup
 
 ## Tourist tab on the Town home screen: 
 * displays Settings, 
