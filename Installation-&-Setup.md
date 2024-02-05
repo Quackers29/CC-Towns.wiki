@@ -17,7 +17,7 @@ On the computer, run the command:
 Now run the command:
 `Command install`
 
-Reboot the computer, the computer will form the first town
+The computer will form the first town
 
 In creative, Duplicate this computer with the same id to create more towns.
 
